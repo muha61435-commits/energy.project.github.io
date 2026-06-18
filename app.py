@@ -1,6 +1,6 @@
 from flask import Flask, render_template_string, request
 
-app = Flask(name)
+app = Flask(__name__)
 
 html_template = """
 <!DOCTYPE html>
@@ -133,5 +133,5 @@ def index():
         e_morning=1200.0, e_noon=1500.0, e_evening=1800.0, e_night=800.0, e_cons=4000.0
     )
 
-if name == 'main':
+if __name__ == '__main__':
     app.run(debug=True, port=5001)
